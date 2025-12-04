@@ -1,0 +1,105 @@
+.hebrew-keyboard input[type="text"]::placeholder{
+    direction: ltr !important;
+    text-align: left !important;
+}
+
+.hebrew-keyboard input[type="text"],
+.hebrew-keyboard textarea {
+    font-size: 16px !important;
+    caret-color: black !important;
+    direction: rtl !important;
+    text-align: right !important;
+}
+
+.ui-keyboard {
+    width: 100%;            
+    max-width: 410px;       
+    margin: 40px auto !important;
+    background-color: #c9c9c9;
+    border: 1px solid #aaaaaa;
+    border-radius: 6px;
+    text-align: center;
+    padding: .3em;     
+    box-sizing: border-box;
+    position:absolute;
+    left:0;top:0;
+    z-index:16000;
+    -ms-touch-action:manipulation;
+    touch-action:manipulation
+}
+
+.ui-key board-has-focus {
+    z-index: 16001;
+}
+
+.ui-keyboard[contenteditable] {
+    white-space: pre;
+}
+
+.ui-keyboard-keyset {
+    white-space:nowrap;    
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+
+.ui-keyboard-button {
+    margin: 1px !important;
+    cursor: pointer;
+    overflow: hidden;
+    -moz-user-focus: ignore;
+    border-radius: 5px !important;
+    padding: 14px 6px !important;
+    border: 1px solid #cccccc !important;
+    background-color: #eeeeee !important;
+    font-size: 14px !important;
+    font-weight: 600 !important;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    line-height: 0 !important;
+    color: #3383bb !important;
+}
+
+.ui-keyboard-button:hover {
+    background-color: #fdfdfd !important;
+    color: #5aa7df !important;
+}
+
+
+.ui-keyboard-space {
+    min-width: 49% !important;
+}
+
+.ui-keyboard-placeholder {
+    color: #888;
+}
+
+@media (max-width: 880px){
+    .ui-keyboard {
+        max-width: 350px !important;
+        margin-top: 20px !important;
+        font-size: 14px;
+    } 
+    .ui-keyboard-button {
+        min-width: auto;
+        padding: 13px 5px !important;
+        font-size: 12px !important;
+    }
+}
+
+@media (max-width: 720px) {
+    .ui-keyboard {
+        max-width: 330px !important;  
+    }
+
+    .ui-keyboard-button {
+        font-size: 11px !important;
+        padding: 12px 5px !important;
+    }
+}
+
+@media (max-width: 370px) {
+    .ui-keyboard-button {
+        font-size: 11px !important;
+        padding: 12px 5px !important;
+    }
+}
+
